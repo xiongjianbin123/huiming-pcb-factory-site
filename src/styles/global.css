@@ -1,0 +1,152 @@
+:root {
+  /* 色板：汇铭智造深森翡翠工业风格 */
+  --color-bg-deep: #f2f5f2;
+  --color-bg-mid: #f7faf8;
+  --color-bg-soft: #eaf2ed;
+  --color-line: #dce6e0;
+  --color-text: #16362c;
+  --color-text-mid: #586e63;
+  --color-text-dim: #7b8d83;
+  --color-accent: #0b8573;
+  --color-accent-strong: #15392f;
+  --color-warn: #c67d1e;
+  --color-danger: #c8473d;
+  --color-ok: #1d8a5a;
+
+  /* 工业灯光色 */
+  --color-light-warm: #f0e0c0;
+  --color-dark-cool: #0f2a22;
+  --color-industrial-gold: #ffd700;
+
+  /* 字体 */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
+
+  /* 间距 */
+  --gap-1: 4px;
+  --gap-2: 8px;
+  --gap-3: 12px;
+  --gap-4: 16px;
+  --gap-6: 24px;
+
+  --radius-1: 6px;
+  --radius-2: 10px;
+  --radius-3: 14px;
+
+  --shadow-1: 0 6px 20px -6px rgba(15, 42, 34, 0.14);
+  --shadow-2: 0 18px 44px -14px rgba(15, 42, 34, 0.22);
+
+  --z-canvas: 0;
+  --z-overlay: 10;
+  --z-panel: 20;
+  --z-modal: 30;
+  --z-toast: 40;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(11, 133, 115, 0.18);
+  color: #0f2a22;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--color-bg-deep);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-1);
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+
+button:hover {
+  background: rgba(21, 57, 47, 0.06);
+  border-color: #7bb9a3;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+button[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+input,
+select {
+  font-family: inherit;
+  color: #16362c;
+  background: #ffffff;
+  border: 1px solid #cedbd3;
+  border-radius: 8px;
+  padding: 7px 11px;
+  outline: none;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+input:hover,
+select:hover {
+  border-color: #82b9a5;
+}
+
+input:focus-visible,
+select:focus-visible {
+  border-color: #0b8573;
+  box-shadow: 0 0 0 3px rgba(11, 133, 115, 0.13);
+}
+
+/* 减弱动效偏好 */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* 滚动条 */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-thumb {
+  background: #c6d4cc;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #98b1a3;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}

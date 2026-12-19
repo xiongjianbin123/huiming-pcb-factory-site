@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%branding/huiming-icon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#2A2F35" />
+    <title>小洲云汇铭 · 智能生产基地三维可视化平台</title>
+    <style>
+      #__errbox {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        max-height: 50vh;
+        overflow: auto;
+        background: #2a1212;
+        color: #ffb3b3;
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 12px;
+        padding: 12px 16px;
+        border-top: 2px solid #c44c4c;
+        z-index: 99999;
+        white-space: pre-wrap;
+        display: none;
+      }
+      #__errbox.is-visible { display: block; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>本平台依赖 JavaScript，请启用后访问。</noscript>
+    <pre id="__errbox"></pre>
+    <script>
+      (function () {
+        var box = document.getElementById('__errbox');
+        function show(msg) {
+          box.textContent += msg + '\n\n';
+          box.classList.add('is-visible');
+        }
+        window.addEventListener('error', function (ev) {
+          show('[error] ' + (ev.error && ev.error.stack ? ev.error.stack : ev.message || ev.filename + ':' + ev.lineno));
+        });
+        window.addEventListener('unhandledrejection', function (ev) {
+          var r = ev.reason;
+          show('[unhandledrejection] ' + (r && r.stack ? r.stack : r));
+        });
+        var origError = console.error;
+        console.error = function () {
+          try {
+            var args = Array.prototype.slice.call(arguments).map(function (a) {
+              if (a instanceof Error) return a.stack || a.message;
+              if (typeof a === 'string') return a;
+              try { return JSON.stringify(a); } catch (_) { return String(a); }
+            });
+            show('[console.error] ' + args.join(' '));
+          } catch (_) {}
+          return origError.apply(console, arguments);
+        };
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+.factory-logo { display:inline-block; position:relative; overflow:hidden; flex-shrink:0; vertical-align:middle; background:transparent; mix-blend-mode:multiply; border-radius:5px; width:36px; height:36px; }
+.factory-logo > img { position:absolute; display:block; max-width:none; height:auto; width:181.971831%; left:-40.56338%; top:-15.492958%; filter:contrast(1.08) brightness(1.04); }
+.factory-logo--mark > img { clip-path:inset(18% 0 38% 0); }
+.factory-logo--wordmark { width:176px; height:49.703704px; border-radius:3px; }
+.factory-logo--wordmark > img { width:127.546296%; left:-10.87963%; top:-36.47541%; }
+.entrance-copy > .factory-logo { margin-bottom:20px; }
+.loading-card > .factory-logo { align-self:center; }
+.product-brand { display:flex; align-items:center; gap:16px; min-width:0; }
+.product-brand > .factory-logo { width:128px; height:36.148148px; }
+@media(max-width:720px){.product-top{align-items:flex-start}.product-brand{flex-direction:column;align-items:flex-start;gap:8px}.product-top > button{flex-shrink:0}}
+
+@media(max-width:600px){
+ .app-shell > .topbar:has(.factory-logo){flex-wrap:wrap;height:auto;min-height:104px;flex-shrink:0;gap:8px;padding:10px 12px;box-sizing:border-box}
+ .app-shell .topbar:has(.factory-logo) .topbar-left{gap:10px;min-width:0}
+ .app-shell .topbar:has(.factory-logo) .mode-switch{flex-basis:100%;max-width:100%;justify-content:center;box-sizing:border-box}
+ .app-shell .topbar:has(.factory-logo) .mode-btn{font-size:10px;padding:6px 9px;white-space:nowrap}
+ .app-shell .topbar:has(.factory-logo) .topbar-right{display:none}
+ .showroom-entrance:has(.factory-logo) .entrance-copy{width:100%;padding:24px;overflow-y:auto;justify-content:flex-start}
+ .showroom-entrance:has(.factory-logo) .entrance-copy h1{font-size:34px}
+ .showroom-entrance:has(.factory-logo) .entrance-copy>.factory-logo{margin-bottom:16px}
+ .showroom-entrance:has(.factory-logo) .entrance-copy>*{flex-shrink:0}
+}

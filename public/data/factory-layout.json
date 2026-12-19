@@ -1,0 +1,1045 @@
+{
+  "version": 1,
+  "source": {
+    "construction": "小洲云艺术创意园2层（施工图0528）.pdf",
+    "constructionPages": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "laboratory": "小洲云艺术创意园2层--实验室526-3.pdf",
+    "laboratoryPage": 1,
+    "status": "drawing-calibrated-not-as-built"
+  },
+  "calibration": {
+    "origin": "PL-02 生产厅左下净边界；+X 图纸向右，-Z 图纸向上，+Y 高度；实际北向待核实",
+    "pdfAnchor": {
+      "left": 327,
+      "right": 960,
+      "bottom": 609,
+      "top": 494
+    },
+    "metersPerPdfPoint": [
+      0.06998420221169036,
+      0.07
+    ],
+    "dimensionSource": "PL-04 第7页：生产厅内净宽44300mm、内净深8050mm",
+    "precision": "图纸手工选点；非现场测量",
+    "labDetailNote": "526-3 右侧电压稳定性图为独立详图，不作为厂房内坐标定位"
+  },
+  "bounds": {
+    "min": {
+      "x": -7.8,
+      "y": 0,
+      "z": -39.05
+    },
+    "max": {
+      "x": 44.3,
+      "y": 4.2,
+      "z": 7.7
+    }
+  },
+  "floorRects": [
+    {
+      "id": "production",
+      "name": "SMT / DIP 生产大厅",
+      "x": 0,
+      "z": -8.05,
+      "width": 44.3,
+      "depth": 8.05
+    },
+    {
+      "id": "west-wing",
+      "name": "实验室及辅助房间",
+      "x": -7.8,
+      "z": -39.05,
+      "width": 7.8,
+      "depth": 39.05
+    },
+    {
+      "id": "south-circulation",
+      "name": "南侧通道",
+      "x": -7.8,
+      "z": 0.0,
+      "width": 52.1,
+      "depth": 7.7
+    },
+    {
+      "id": "fixture",
+      "name": "治具存放室",
+      "x": 36.85,
+      "z": -15.75,
+      "width": 7.45,
+      "depth": 7.7
+    }
+  ],
+  "rooms": [
+    {
+      "id": "production",
+      "name": "SMT / DIP 生产大厅",
+      "x": 0,
+      "z": -8.05,
+      "width": 44.3,
+      "depth": 8.05
+    },
+    {
+      "id": "assembly",
+      "name": "装配包装",
+      "x": -7.8,
+      "z": -7.7,
+      "width": 5.6,
+      "depth": 7.7
+    },
+    {
+      "id": "material",
+      "name": "电子物料库",
+      "x": -7.8,
+      "z": -13.35,
+      "width": 5.6,
+      "depth": 5.65
+    },
+    {
+      "id": "aging",
+      "name": "老化室",
+      "x": -7.8,
+      "z": -20.35,
+      "width": 5.6,
+      "depth": 7
+    },
+    {
+      "id": "water",
+      "name": "防水实验室",
+      "x": -7.8,
+      "z": -23.375,
+      "width": 5.6,
+      "depth": 3.025
+    },
+    {
+      "id": "laboratory",
+      "name": "实验室",
+      "x": -7.8,
+      "z": -37.55,
+      "width": 7.8,
+      "depth": 14.175
+    },
+    {
+      "id": "power",
+      "name": "配电房",
+      "x": -7.8,
+      "z": -39.05,
+      "width": 7.8,
+      "depth": 1.5
+    },
+    {
+      "id": "fixture",
+      "name": "治具存放室",
+      "x": 36.85,
+      "z": -15.75,
+      "width": 7.45,
+      "depth": 7.7
+    },
+    {
+      "id": "changing",
+      "name": "更衣 / 风淋",
+      "x": 39.75,
+      "z": 0.0,
+      "width": 4.55,
+      "depth": 7.7
+    }
+  ],
+  "walls": [
+    {
+      "id": "west-exterior-7.7",
+      "to": [
+        -7.8,
+        -30.5
+      ],
+      "height": 3.2,
+      "material": "exterior",
+      "from": [
+        -7.8,
+        7.7
+      ]
+    },
+    {
+      "id": "west-exterior32.1",
+      "to": [
+        -7.8,
+        -39.05
+      ],
+      "height": 3.2,
+      "material": "exterior",
+      "from": [
+        -7.8,
+        -32.1
+      ]
+    },
+    {
+      "id": "south-exterior-7.8",
+      "to": [
+        12,
+        7.7
+      ],
+      "height": 3.2,
+      "material": "exterior",
+      "from": [
+        -7.8,
+        7.7
+      ]
+    },
+    {
+      "id": "south-exterior14",
+      "to": [
+        32,
+        7.7
+      ],
+      "height": 3.2,
+      "material": "exterior",
+      "from": [
+        14,
+        7.7
+      ]
+    },
+    {
+      "id": "south-exterior34",
+      "to": [
+        44.3,
+        7.7
+      ],
+      "height": 3.2,
+      "material": "exterior",
+      "from": [
+        34,
+        7.7
+      ]
+    },
+    {
+      "id": "east-exterior-7.7",
+      "to": [
+        44.3,
+        -15.75
+      ],
+      "height": 3.2,
+      "material": "exterior",
+      "from": [
+        44.3,
+        7.7
+      ]
+    },
+    {
+      "id": "fixture-north36.85",
+      "to": [
+        44.3,
+        -15.75
+      ],
+      "height": 3.2,
+      "material": "glass",
+      "from": [
+        36.85,
+        -15.75
+      ]
+    },
+    {
+      "id": "fixture-west8.05",
+      "to": [
+        36.85,
+        -15.75
+      ],
+      "height": 3.2,
+      "material": "glass",
+      "from": [
+        36.85,
+        -8.05
+      ]
+    },
+    {
+      "id": "production-north0",
+      "to": [
+        36.85,
+        -8.05
+      ],
+      "height": 3.2,
+      "material": "glass",
+      "from": [
+        0,
+        -8.05
+      ]
+    },
+    {
+      "id": "west-inner8.05",
+      "to": [
+        0,
+        -39.05
+      ],
+      "height": 3.2,
+      "material": "glass",
+      "from": [
+        0,
+        -8.05
+      ]
+    },
+    {
+      "id": "west-north-7.8",
+      "to": [
+        0,
+        -39.05
+      ],
+      "height": 3.2,
+      "material": "exterior",
+      "from": [
+        -7.8,
+        -39.05
+      ]
+    },
+    {
+      "id": "production-south0",
+      "to": [
+        11.3,
+        0
+      ],
+      "height": 3.2,
+      "material": "glass",
+      "from": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "production-south12.9",
+      "to": [
+        39.9,
+        0
+      ],
+      "height": 3.2,
+      "material": "glass",
+      "from": [
+        12.9,
+        0
+      ]
+    },
+    {
+      "id": "production-south41.5",
+      "to": [
+        44.3,
+        0
+      ],
+      "height": 3.2,
+      "material": "glass",
+      "from": [
+        41.5,
+        0
+      ]
+    },
+    {
+      "id": "fixture-entry36.85",
+      "to": [
+        42.2,
+        -8.05
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        36.85,
+        -8.05
+      ]
+    },
+    {
+      "id": "fixture-entry43.8",
+      "to": [
+        44.3,
+        -8.05
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        43.8,
+        -8.05
+      ]
+    },
+    {
+      "id": "corridor0",
+      "to": [
+        -2.2,
+        -0.5
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        -2.2,
+        0
+      ]
+    },
+    {
+      "id": "corridor1.7",
+      "to": [
+        -2.2,
+        -11.3
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        -2.2,
+        -1.7
+      ]
+    },
+    {
+      "id": "corridor12.5",
+      "to": [
+        -2.2,
+        -18.3
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        -2.2,
+        -12.5
+      ]
+    },
+    {
+      "id": "corridor19.5",
+      "to": [
+        -2.2,
+        -21.1
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        -2.2,
+        -19.5
+      ]
+    },
+    {
+      "id": "corridor22.3",
+      "to": [
+        -2.2,
+        -23.375
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        -2.2,
+        -22.3
+      ]
+    },
+    {
+      "id": "west-partition-7.8",
+      "to": [
+        -2.2,
+        -7.7
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        -7.8,
+        -7.7
+      ]
+    },
+    {
+      "id": "west-partition-7.8",
+      "to": [
+        -2.2,
+        -13.35
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        -7.8,
+        -13.35
+      ]
+    },
+    {
+      "id": "west-partition-7.8",
+      "to": [
+        -2.2,
+        -20.35
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        -7.8,
+        -20.35
+      ]
+    },
+    {
+      "id": "lab-entry-7.8",
+      "to": [
+        -2,
+        -23.375
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        -7.8,
+        -23.375
+      ]
+    },
+    {
+      "id": "lab-entry-0.4",
+      "to": [
+        0,
+        -23.375
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        -0.4,
+        -23.375
+      ]
+    },
+    {
+      "id": "power-partition-7.8",
+      "to": [
+        -7.1,
+        -37.55
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        -7.8,
+        -37.55
+      ]
+    },
+    {
+      "id": "power-partition-5.9",
+      "to": [
+        0,
+        -37.55
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        -5.9,
+        -37.55
+      ]
+    },
+    {
+      "id": "changing-west-7.7",
+      "to": [
+        39.75,
+        3.2
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        39.75,
+        7.7
+      ]
+    },
+    {
+      "id": "changing-west-1.8",
+      "to": [
+        39.75,
+        0
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        39.75,
+        1.8
+      ]
+    },
+    {
+      "id": "changing-entry39.75",
+      "to": [
+        39.9,
+        0
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        39.75,
+        0
+      ]
+    },
+    {
+      "id": "changing-entry41.5",
+      "to": [
+        42.3,
+        0
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        41.5,
+        0
+      ]
+    },
+    {
+      "id": "changing-entry43.5",
+      "to": [
+        44.3,
+        0
+      ],
+      "height": 3.2,
+      "material": "panel",
+      "from": [
+        43.5,
+        0
+      ]
+    }
+  ],
+  "columns": [
+    [
+      -7.5,
+      0
+    ],
+    [
+      -7.5,
+      -7.7
+    ],
+    [
+      -7.5,
+      -15.5
+    ],
+    [
+      -7.5,
+      -23.375
+    ],
+    [
+      -7.5,
+      -31.15
+    ],
+    [
+      -7.5,
+      -38.75
+    ],
+    [
+      0.2,
+      0
+    ],
+    [
+      0.2,
+      -8.05
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      9,
+      -8.05
+    ],
+    [
+      15.9,
+      0
+    ],
+    [
+      15.9,
+      -8.05
+    ],
+    [
+      22.3,
+      0
+    ],
+    [
+      22.3,
+      -8.05
+    ],
+    [
+      29.5,
+      0
+    ],
+    [
+      29.5,
+      -8.05
+    ],
+    [
+      36.85,
+      0
+    ],
+    [
+      36.85,
+      -8.05
+    ],
+    [
+      44,
+      0
+    ],
+    [
+      44,
+      -8.05
+    ],
+    [
+      0,
+      7.4
+    ],
+    [
+      9,
+      7.4
+    ],
+    [
+      15.9,
+      7.4
+    ],
+    [
+      22.3,
+      7.4
+    ],
+    [
+      29.5,
+      7.4
+    ],
+    [
+      36.85,
+      7.4
+    ],
+    [
+      44,
+      7.4
+    ]
+  ],
+  "plannedStations": [
+    {
+      "id": "PL02-SMT1-01",
+      "name": "上板机",
+      "lineId": "SMT-1",
+      "position": [
+        39.751,
+        0,
+        -5.6
+      ],
+      "sizeM": [
+        1.37,
+        1.3,
+        0.7
+      ],
+      "sizeEvidence": "dimension-label",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null,
+      "representativeAssetId": "SZ-PROD-001"
+    },
+    {
+      "id": "PL02-SMT1-02",
+      "name": "锡膏印刷机",
+      "lineId": "SMT-1",
+      "position": [
+        38.421,
+        0,
+        -5.6
+      ],
+      "sizeM": [
+        1.14,
+        1.5,
+        1.36
+      ],
+      "sizeEvidence": "dimension-label",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null,
+      "representativeAssetId": "SZ-PROD-002"
+    },
+    {
+      "id": "PL02-SMT1-03",
+      "name": "锡膏检测SPI",
+      "lineId": "SMT-1",
+      "position": [
+        37.512,
+        0,
+        -5.6
+      ],
+      "sizeM": [
+        0.28,
+        1.5,
+        1.65
+      ],
+      "sizeEvidence": "outline-estimate",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null,
+      "representativeAssetId": null
+    },
+    {
+      "id": "PL02-SMT1-04",
+      "name": "筛选机",
+      "lineId": "SMT-1",
+      "position": [
+        36.812,
+        0,
+        -5.6
+      ],
+      "sizeM": [
+        0.85,
+        1.3,
+        0.7
+      ],
+      "sizeEvidence": "outline-estimate",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null,
+      "representativeAssetId": "SZ-PROD-020"
+    },
+    {
+      "id": "PL02-SMT1-05",
+      "name": "贴片机",
+      "lineId": "SMT-1",
+      "position": [
+        35.622,
+        0,
+        -5.6
+      ],
+      "sizeM": [
+        1.254,
+        1.445,
+        1.44
+      ],
+      "sizeEvidence": "dimension-label",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null,
+      "representativeAssetId": "SZ-PROD-004"
+    },
+    {
+      "id": "PL02-SMT1-06",
+      "name": "贴片机",
+      "lineId": "SMT-1",
+      "position": [
+        34.362,
+        0,
+        -5.6
+      ],
+      "sizeM": [
+        1.254,
+        1.445,
+        1.44
+      ],
+      "sizeEvidence": "dimension-label",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null,
+      "representativeAssetId": "SZ-PROD-005"
+    },
+    {
+      "id": "PL02-SMT1-07",
+      "name": "回流焊",
+      "lineId": "SMT-1",
+      "position": [
+        30.933,
+        0,
+        -5.6
+      ],
+      "sizeM": [
+        4.65,
+        1.6,
+        1.52
+      ],
+      "sizeEvidence": "dimension-label",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null,
+      "representativeAssetId": "SZ-PROD-007"
+    },
+    {
+      "id": "PL02-SMT1-08",
+      "name": "收板机",
+      "lineId": "SMT-1",
+      "position": [
+        27.574,
+        0,
+        -5.6
+      ],
+      "sizeM": [
+        1.5,
+        1.3,
+        0.7
+      ],
+      "sizeEvidence": "outline-estimate",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null,
+      "representativeAssetId": "SZ-PROD-021"
+    },
+    {
+      "id": "PL02-SMT1-09",
+      "name": "离线AOI",
+      "lineId": "SMT-1",
+      "position": [
+        26.314,
+        0,
+        -5.6
+      ],
+      "sizeM": [
+        0.868,
+        1.3,
+        1.033
+      ],
+      "sizeEvidence": "dimension-label",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null,
+      "representativeAssetId": "SZ-PROD-009"
+    },
+    {
+      "id": "PL02-SMT2-01",
+      "name": "上板机",
+      "lineId": "SMT-2",
+      "position": [
+        39.751,
+        0,
+        -2.268
+      ],
+      "sizeM": [
+        1.37,
+        1.3,
+        0.7
+      ],
+      "sizeEvidence": "dimension-label",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null
+    },
+    {
+      "id": "PL02-SMT2-02",
+      "name": "锡膏印刷机",
+      "lineId": "SMT-2",
+      "position": [
+        38.421,
+        0,
+        -2.268
+      ],
+      "sizeM": [
+        1.14,
+        1.5,
+        1.36
+      ],
+      "sizeEvidence": "dimension-label",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null
+    },
+    {
+      "id": "PL02-SMT2-03",
+      "name": "锡膏检测SPI",
+      "lineId": "SMT-2",
+      "position": [
+        37.512,
+        0,
+        -2.268
+      ],
+      "sizeM": [
+        0.28,
+        1.5,
+        1.65
+      ],
+      "sizeEvidence": "outline-estimate",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null
+    },
+    {
+      "id": "PL02-SMT2-04",
+      "name": "筛选机",
+      "lineId": "SMT-2",
+      "position": [
+        36.812,
+        0,
+        -2.268
+      ],
+      "sizeM": [
+        0.85,
+        1.3,
+        0.7
+      ],
+      "sizeEvidence": "outline-estimate",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null
+    },
+    {
+      "id": "PL02-SMT2-05",
+      "name": "贴片机",
+      "lineId": "SMT-2",
+      "position": [
+        35.622,
+        0,
+        -2.268
+      ],
+      "sizeM": [
+        1.254,
+        1.445,
+        1.44
+      ],
+      "sizeEvidence": "dimension-label",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null
+    },
+    {
+      "id": "PL02-SMT2-06",
+      "name": "贴片机",
+      "lineId": "SMT-2",
+      "position": [
+        34.362,
+        0,
+        -2.268
+      ],
+      "sizeM": [
+        1.254,
+        1.445,
+        1.44
+      ],
+      "sizeEvidence": "dimension-label",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null
+    },
+    {
+      "id": "PL02-SMT2-07",
+      "name": "回流焊",
+      "lineId": "SMT-2",
+      "position": [
+        30.933,
+        0,
+        -2.268
+      ],
+      "sizeM": [
+        4.65,
+        1.6,
+        1.52
+      ],
+      "sizeEvidence": "dimension-label",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null
+    },
+    {
+      "id": "PL02-SMT2-08",
+      "name": "收板机",
+      "lineId": "SMT-2",
+      "position": [
+        27.574,
+        0,
+        -2.268
+      ],
+      "sizeM": [
+        1.5,
+        1.3,
+        0.7
+      ],
+      "sizeEvidence": "outline-estimate",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null
+    },
+    {
+      "id": "PL02-SMT2-09",
+      "name": "离线AOI",
+      "lineId": "SMT-2",
+      "position": [
+        26.314,
+        0,
+        -2.268
+      ],
+      "sizeM": [
+        0.868,
+        1.3,
+        1.033
+      ],
+      "sizeEvidence": "dimension-label",
+      "sourcePage": 5,
+      "status": "drawing-planned",
+      "assetId": null
+    }
+  ]
+}

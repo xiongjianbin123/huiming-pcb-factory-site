@@ -1,0 +1,91 @@
+.walk-controls {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  z-index: 25;
+  max-width: min(460px, calc(100vw - 32px));
+  color: #e8f5ee;
+}
+
+.walk-controls button {
+  color: #f4faf7;
+  background: linear-gradient(120deg, rgba(21, 57, 47, 0.94) 0%, rgba(28, 78, 63, 0.94) 100%);
+  border: 1px solid rgba(98, 214, 179, 0.28);
+  border-radius: 11px;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  backdrop-filter: blur(14px) saturate(1.12);
+  -webkit-backdrop-filter: blur(14px) saturate(1.12);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 10px 26px -8px rgba(12, 34, 27, 0.42),
+    0 2px 6px rgba(12, 34, 27, 0.18);
+  transition:
+    transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    filter 160ms ease,
+    border-color 160ms ease,
+    box-shadow 180ms ease;
+}
+
+.walk-controls button:hover {
+  background: linear-gradient(120deg, rgba(24, 65, 53, 0.97) 0%, rgba(32, 90, 73, 0.97) 100%);
+  border-color: rgba(110, 224, 189, 0.56);
+  filter: brightness(1.05);
+  transform: translateY(-1.5px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.24),
+    0 14px 30px -8px rgba(12, 34, 27, 0.5);
+}
+
+.walk-controls button:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.walk-controls p {
+  margin: 8px 0;
+  padding: 8px 13px;
+  background: rgba(18, 48, 39, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(16px) saturate(1.15);
+  -webkit-backdrop-filter: blur(16px) saturate(1.15);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 10px 24px -10px rgba(10, 28, 22, 0.36);
+  color: #dceee5;
+  border-radius: 10px;
+  font-size: 12px;
+  letter-spacing: 0.15px;
+}
+
+.walk-pad {
+  display: flex;
+  gap: 7px;
+}
+
+.walk-pad button {
+  min-width: 46px;
+  min-height: 46px;
+  font-size: 20px;
+  touch-action: none;
+  user-select: none;
+}
+
+.walk-controls button:focus-visible {
+  outline: 2px solid #4ec4a3;
+  outline-offset: 3px;
+}
+
+@media (max-width: 720px) {
+  .walk-controls {
+    left: 12px;
+    bottom: 12px;
+    max-width: calc(100vw - 24px);
+  }
+  .walk-controls button {
+    padding: 9px 14px;
+    font-size: 12.5px;
+  }
+}

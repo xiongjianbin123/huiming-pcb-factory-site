@@ -1,0 +1,101 @@
+[
+  {
+    "id": "H-SOP-01",
+    "order": 1,
+    "name": "上板机操作",
+    "station": "吸送一体上板机",
+    "category": "production",
+    "duration": 0,
+    "note": "吸送一体上板机对应的生产工艺节点。"
+  },
+  {
+    "id": "H-SOP-02",
+    "order": 2,
+    "name": "印刷机操作",
+    "station": "锡膏印刷机 德森 Classic1008",
+    "category": "production",
+    "duration": 0,
+    "note": "锡膏印刷机 德森 Classic1008对应的生产工艺节点。"
+  },
+  {
+    "id": "H-SOP-11",
+    "order": 3,
+    "name": "SPI 锡膏检测",
+    "station": "锡膏检测 SPI",
+    "category": "production",
+    "duration": 0,
+    "note": "锡膏检测 SPI对应的生产工艺节点。"
+  },
+  {
+    "id": "H-SOP-03",
+    "order": 4,
+    "name": "贴片机操作",
+    "station": "雅马哈 YS12 高速 + 泛用",
+    "category": "production",
+    "duration": 0,
+    "note": "雅马哈 YS12 高速 + 泛用对应的生产工艺节点。"
+  },
+  {
+    "id": "H-SOP-04",
+    "order": 5,
+    "name": "回流焊炉操作",
+    "station": "HELLER 1809EXL",
+    "category": "production",
+    "duration": 0,
+    "note": "HELLER 1809EXL对应的生产工艺节点。"
+  },
+  {
+    "id": "H-SOP-05",
+    "order": 6,
+    "name": "AOI 检查仪操作",
+    "station": "离线 AOI / DIP 在线 AOI / 波峰后 AOI",
+    "category": "production",
+    "duration": 0,
+    "note": "离线 AOI / DIP 在线 AOI / 波峰后 AOI对应的生产工艺节点。"
+  },
+  {
+    "id": "H-SOP-06",
+    "order": 7,
+    "name": "手工插件作业",
+    "station": "插件线 / DIP 段流水线",
+    "category": "production",
+    "duration": 0,
+    "note": "插件线 / DIP 段流水线对应的生产工艺节点。"
+  },
+  {
+    "id": "H-SOP-07",
+    "order": 8,
+    "name": "波峰焊操作",
+    "station": "波峰焊 + 下波峰",
+    "category": "production",
+    "duration": 0,
+    "note": "波峰焊 + 下波峰对应的生产工艺节点。"
+  },
+  {
+    "id": "H-SOP-08",
+    "order": 9,
+    "name": "手工焊接作业",
+    "station": "返修工位",
+    "category": "production",
+    "duration": 0,
+    "note": "返修工位对应的生产工艺节点。"
+  },
+  {
+    "id": "H-SOP-09",
+    "order": 10,
+    "name": "FCT 功能测试",
+    "station": "FCT 测试台",
+    "category": "production",
+    "duration": 0,
+    "note": "FCT 测试台对应的生产工艺节点。"
+  },
+  {
+    "id": "H-SOP-10",
+    "order": 11,
+    "name": "ICT 在线测试",
+    "station": "ICT 在线测试仪",
+    "category": "production",
+    "duration": 0,
+    "note": "ICT 在线测试仪对应的生产工艺节点。"
+  }
+]

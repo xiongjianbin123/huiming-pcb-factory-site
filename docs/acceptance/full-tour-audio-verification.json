@@ -1,0 +1,9 @@
+{
+  "voiceId": "Chinese_patitent_teacher",
+  "voiceName": "温柔女教师",
+  "clips": 28,
+  "speech_seconds": 518.79,
+  "tour_seconds_with_transitions": 549.59,
+  "minimum_independent_transcript_similarity": 0.886,
+  "note": "Long-form ASR hallucinated repeated words at the last segment; independent last-clip recheck matched the complete narration at 0.941. Source audio was not altered."
+}

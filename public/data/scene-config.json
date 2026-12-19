@@ -1,0 +1,75 @@
+{
+  "siteId": "SITE-XZYHM-2F",
+  "siteName": "小洲云艺术创意园 2F · 汇通国信 SMT 智能生产基地",
+  "company": "广州汇铭智能装备有限公司",
+  "version": "2.0.0",
+  "units": {
+    "unit": "meter",
+    "yAxis": "up",
+    "zAxis": "page-down"
+  },
+  "origin": {
+    "cad": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "description": "PL-02 生产厅左下净边界；+X 图纸向右，-Z 图纸向上，+Y 高度；实际北向待核实"
+  },
+  "bounds": {
+    "min": {
+      "x": -7.8,
+      "y": 0,
+      "z": -39.05
+    },
+    "max": {
+      "x": 44.3,
+      "y": 4.2,
+      "z": 7.7
+    }
+  },
+  "camera": {
+    "default": {
+      "position": {
+        "x": 25,
+        "y": 12,
+        "z": 15
+      },
+      "target": {
+        "x": 22,
+        "y": 0.8,
+        "z": -4
+      },
+      "fov": 47
+    },
+    "near": 0.1,
+    "far": 500,
+    "minDistance": 0.5,
+    "maxDistance": 110
+  },
+  "lighting": {
+    "directional": {
+      "position": {
+        "x": -8,
+        "y": 18,
+        "z": 6
+      },
+      "intensity": 1.4,
+      "shadowMapSize": 2048
+    },
+    "ambient": {
+      "intensity": 0.45
+    },
+    "environmentHdr": ""
+  },
+  "renderer": {
+    "antialias": true,
+    "toneMapping": "ACESFilmic",
+    "toneMappingExposure": 1.05,
+    "outputColorSpace": "SRGBColorSpace",
+    "shadowMap": {
+      "enabled": true,
+      "type": "PCFSoftShadowMap"
+    }
+  }
+}

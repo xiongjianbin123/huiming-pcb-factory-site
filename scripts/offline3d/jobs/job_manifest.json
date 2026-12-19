@@ -1,0 +1,61 @@
+{
+  "_comment": "照片 → 设备映射。首次 spike 仅 5 台代表设备；通过后再扩到 A 级 13 台。",
+  "_notes": [
+    "IMG_7200.jpeg 与 IMG_7200 (1).jpeg 字节完全相同，已去重只保留一张。",
+    "IMG_6496 是生产线整体概览（4 台设备同框），不适合作单设备重建，跳过。",
+    "需要人工核对照片与设备的对应关系；以下 mapping 基于 PHASE3_COMPLETION.md 的描述推断。",
+    "needs_human_verify=true 的条目，spike 跑完后用 inspect_glb.py 视觉确认。"
+  ],
+  "items": [
+    {
+      "id": "IMG_6497",
+      "photo_path": "/Users/xiongjianbin/MAC-400G/项目资料/个人自研软件/22、智能生产基地三维网站/app/scripts/offline3d/inputs/IMG_6497.jpeg",
+      "equipment_id": "SZ-PROD-037",
+      "level": "A",
+      "size_m": [1.5, 1.2, 1.5],
+      "rotation_y_deg": 0,
+      "notes": "FCT 功能测试台（红/黄/绿三色信号塔灯），A 级旗舰生产设备",
+      "needs_human_verify": true
+    },
+    {
+      "id": "IMG_7190",
+      "photo_path": "/Users/xiongjianbin/MAC-400G/项目资料/个人自研软件/22、智能生产基地三维网站/app/scripts/offline3d/inputs/IMG_7190.jpeg",
+      "equipment_id": "SZ-INSP-066",
+      "level": "A",
+      "size_m": [1.2, 0.8, 1.7],
+      "rotation_y_deg": 0,
+      "notes": "广东启亚 QY-B-408B 恒温恒湿试验箱（大型检测系统），老化实验室旗舰",
+      "needs_human_verify": true
+    },
+    {
+      "id": "IMG_7191",
+      "photo_path": "/Users/xiongjianbin/MAC-400G/项目资料/个人自研软件/22、智能生产基地三维网站/app/scripts/offline3d/inputs/IMG_7191.jpeg",
+      "equipment_id": "SZ-INSP-063",
+      "level": "A",
+      "size_m": [0.6, 0.8, 1.7],
+      "rotation_y_deg": 0,
+      "notes": "上海索莘 EMC T02 W 多功能抗扰度测试仪（FCT/TRI 测试设备，可见 4 按钮控制面板）",
+      "needs_human_verify": true
+    },
+    {
+      "id": "IMG_7196",
+      "photo_path": "/Users/xiongjianbin/MAC-400G/项目资料/个人自研软件/22、智能生产基地三维网站/app/scripts/offline3d/inputs/IMG_7196.jpeg",
+      "equipment_id": "SZ-INSP-053",
+      "level": "A",
+      "size_m": [0.5, 0.6, 0.2],
+      "rotation_y_deg": 0,
+      "notes": "普源精电 DSA875 频谱分析仪（小型台式仪表）",
+      "needs_human_verify": true
+    },
+    {
+      "id": "IMG_7200",
+      "photo_path": "/Users/xiongjianbin/MAC-400G/项目资料/个人自研软件/22、智能生产基地三维网站/app/scripts/offline3d/inputs/IMG_7200.jpeg",
+      "equipment_id": "SZ-INSP-048",
+      "level": "A",
+      "size_m": [0.6, 0.8, 1.7],
+      "rotation_y_deg": 0,
+      "notes": "上海索莘 SUR 700 雷击浪涌发生器（EMC 实验室设备）",
+      "needs_human_verify": true
+    }
+  ]
+}

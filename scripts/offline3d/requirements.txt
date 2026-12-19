@@ -1,0 +1,17 @@
+# 离线 3D 重建管线依赖
+# Python >= 3.10
+#
+# 必备（管线运行）：
+trimesh>=4.0,<5.0          # GLB 读写与 bounds/transform 计算
+numpy>=1.24,<2.0           # 数值
+pillow>=10.0               # 图像尺寸检查
+PyYAML>=6.0                # config.yaml 读取
+jsonschema>=4.20           # job_manifest 校验
+
+# 可选 backend：
+# triposr —— Apple Silicon MPS 跑 TripoSR（pip 安装 abstract3d）
+# abstract3d>=0.4.0
+#
+# 备用（HF 上云推理 / 第三方镜像）：
+# huggingface_hub>=0.20
+# requests>=2.31

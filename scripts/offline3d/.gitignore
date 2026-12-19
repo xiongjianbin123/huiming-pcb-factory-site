@@ -1,0 +1,21 @@
+# Python 虚拟环境
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# 中间产物
+out/
+*.log
+pipeline.log
+
+# 模型权重（如有 cache）
+weights/
+*.safetensors
+*.bin
+*.pth
+*.onnx
+
+# 临时 GLB
+*.glb.tmp

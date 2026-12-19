@@ -1,0 +1,1730 @@
+{
+  "results": [
+    {
+      "id": "SZ-PROD-001",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut",
+        "magazine-pcb-slots",
+        "magazine-lift-guide",
+        "magazine-adjuster"
+      ],
+      "calls": 1,
+      "triangles": 12,
+      "camera": [
+        4.027863322395645e-16,
+        1.2500000000000002,
+        -3.289
+      ]
+    },
+    {
+      "id": "SZ-PROD-002",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 441,
+      "triangles": 119614,
+      "camera": [
+        4.663026384773419e-16,
+        1.25,
+        -3.8076499999999998
+      ]
+    },
+    {
+      "id": "SZ-PROD-003",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "conveyor-end-roller",
+        "belt-bearing-block",
+        "conveyor-drive-motor",
+        "rail-width-leadscrew",
+        "rail-adjustment-wheel",
+        "photoelectric-sensor",
+        "sensor-lens"
+      ],
+      "calls": 145,
+      "triangles": 10854,
+      "camera": [
+        2.633602941566383e-16,
+        1.2499999999999998,
+        -2.1505
+      ]
+    },
+    {
+      "id": "SZ-PROD-004",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 627,
+      "triangles": 68882,
+      "camera": [
+        5.283007500782165e-16,
+        1.2499999999999996,
+        -4.313903000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-005",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 627,
+      "triangles": 68882,
+      "camera": [
+        5.283007500782165e-16,
+        1.2499999999999996,
+        -4.313903000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-006",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "conveyor-end-roller",
+        "belt-bearing-block",
+        "conveyor-drive-motor",
+        "rail-width-leadscrew",
+        "rail-adjustment-wheel",
+        "photoelectric-sensor",
+        "sensor-lens"
+      ],
+      "calls": 145,
+      "triangles": 10854,
+      "camera": [
+        2.633602941566383e-16,
+        1.2499999999999998,
+        -2.1505
+      ]
+    },
+    {
+      "id": "SZ-PROD-007",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 455,
+      "triangles": 81538,
+      "camera": [
+        8.456492309812262e-16,
+        1.2500000000000002,
+        -6.905250000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-008",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "conveyor-end-roller",
+        "belt-bearing-block",
+        "conveyor-drive-motor",
+        "rail-width-leadscrew",
+        "rail-adjustment-wheel",
+        "photoelectric-sensor",
+        "sensor-lens"
+      ],
+      "calls": 145,
+      "triangles": 10854,
+      "camera": [
+        2.633602941566383e-16,
+        1.2499999999999998,
+        -2.1505
+      ]
+    },
+    {
+      "id": "SZ-PROD-009",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 151,
+      "triangles": 21514,
+      "camera": [
+        4.647534602764207e-16,
+        1.2499999999999998,
+        -3.795000000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-010",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "conveyor-end-roller",
+        "belt-bearing-block",
+        "conveyor-drive-motor",
+        "rail-width-leadscrew",
+        "rail-adjustment-wheel",
+        "photoelectric-sensor",
+        "sensor-lens"
+      ],
+      "calls": 145,
+      "triangles": 10854,
+      "camera": [
+        2.633602941566383e-16,
+        1.2499999999999998,
+        -2.1505
+      ]
+    },
+    {
+      "id": "SZ-PROD-011",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "conveyor-end-roller",
+        "belt-bearing-block",
+        "conveyor-drive-motor",
+        "rail-width-leadscrew",
+        "rail-adjustment-wheel",
+        "photoelectric-sensor",
+        "sensor-lens",
+        "workbench-esd-surface",
+        "workbench-power-strip",
+        "workbench-sockets"
+      ],
+      "calls": 165,
+      "triangles": 14838,
+      "camera": [
+        4.3646411921611675e-16,
+        1.25,
+        -3.5640000000000005
+      ]
+    },
+    {
+      "id": "SZ-PROD-012",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 241,
+      "triangles": 40350,
+      "camera": [
+        6.365101738568369e-16,
+        1.2499999999999996,
+        -5.197500000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-013",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "conveyor-end-roller",
+        "belt-bearing-block",
+        "conveyor-drive-motor",
+        "rail-width-leadscrew",
+        "rail-adjustment-wheel",
+        "photoelectric-sensor",
+        "sensor-lens"
+      ],
+      "calls": 145,
+      "triangles": 10854,
+      "camera": [
+        4.647534602764207e-16,
+        1.2499999999999998,
+        -3.795000000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-014",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "conveyor-end-roller",
+        "belt-bearing-block",
+        "conveyor-drive-motor",
+        "rail-width-leadscrew",
+        "rail-adjustment-wheel",
+        "photoelectric-sensor",
+        "sensor-lens"
+      ],
+      "calls": 145,
+      "triangles": 10854,
+      "camera": [
+        4.647534602764207e-16,
+        1.2499999999999998,
+        -3.795000000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-015",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "conveyor-end-roller",
+        "belt-bearing-block",
+        "conveyor-drive-motor",
+        "rail-width-leadscrew",
+        "rail-adjustment-wheel",
+        "photoelectric-sensor",
+        "sensor-lens"
+      ],
+      "calls": 145,
+      "triangles": 10854,
+      "camera": [
+        5.45580149020146e-16,
+        1.2499999999999998,
+        -4.455000000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-016",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "conveyor-end-roller",
+        "belt-bearing-block",
+        "conveyor-drive-motor",
+        "rail-width-leadscrew",
+        "rail-adjustment-wheel",
+        "photoelectric-sensor",
+        "sensor-lens",
+        "workbench-esd-surface",
+        "workbench-power-strip",
+        "workbench-sockets"
+      ],
+      "calls": 165,
+      "triangles": 14838,
+      "camera": [
+        5.45580149020146e-16,
+        1.2499999999999998,
+        -4.455000000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-017",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "conveyor-end-roller",
+        "belt-bearing-block",
+        "conveyor-drive-motor",
+        "rail-width-leadscrew",
+        "rail-adjustment-wheel",
+        "photoelectric-sensor",
+        "sensor-lens",
+        "workbench-esd-surface",
+        "workbench-power-strip",
+        "workbench-sockets"
+      ],
+      "calls": 165,
+      "triangles": 14838,
+      "camera": [
+        5.45580149020146e-16,
+        1.2499999999999998,
+        -4.455000000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-018",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "conveyor-end-roller",
+        "belt-bearing-block",
+        "conveyor-drive-motor",
+        "rail-width-leadscrew",
+        "rail-adjustment-wheel",
+        "photoelectric-sensor",
+        "sensor-lens",
+        "workbench-esd-surface",
+        "workbench-power-strip",
+        "workbench-sockets"
+      ],
+      "calls": 165,
+      "triangles": 14838,
+      "camera": [
+        5.45580149020146e-16,
+        1.2499999999999998,
+        -4.455000000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-019",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 155,
+      "triangles": 21418,
+      "camera": [
+        4.647534602764207e-16,
+        1.2499999999999998,
+        -3.795000000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-020",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut",
+        "magazine-pcb-slots",
+        "magazine-lift-guide",
+        "magazine-adjuster"
+      ],
+      "calls": 77,
+      "triangles": 13782,
+      "camera": [
+        4.027863322395645e-16,
+        1.2500000000000002,
+        -3.289
+      ]
+    },
+    {
+      "id": "SZ-PROD-021",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut",
+        "magazine-pcb-slots",
+        "magazine-lift-guide",
+        "magazine-adjuster"
+      ],
+      "calls": 77,
+      "triangles": 13782,
+      "camera": [
+        4.027863322395645e-16,
+        1.2500000000000002,
+        -3.289
+      ]
+    },
+    {
+      "id": "SZ-PROD-022",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 51,
+      "triangles": 13518,
+      "camera": [
+        4.647534602764207e-16,
+        1.2499999999999998,
+        -3.795000000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-023",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 137,
+      "triangles": 27902,
+      "camera": [
+        8.183702235302189e-16,
+        1.2499999999999993,
+        -6.682500000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-024",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 75,
+      "triangles": 22014,
+      "camera": [
+        4.027863322395645e-16,
+        1.2500000000000002,
+        -3.289
+      ]
+    },
+    {
+      "id": "SZ-PROD-025",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 75,
+      "triangles": 22014,
+      "camera": [
+        4.027863322395645e-16,
+        1.2500000000000002,
+        -3.289
+      ]
+    },
+    {
+      "id": "SZ-PROD-026",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 73,
+      "triangles": 21238,
+      "camera": [
+        2.478685121474243e-16,
+        1.25,
+        -2.024
+      ]
+    },
+    {
+      "id": "SZ-PROD-027",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 127,
+      "triangles": 35146,
+      "camera": [
+        1.5920408388915596e-16,
+        1.23,
+        -1.3000000000000003
+      ]
+    },
+    {
+      "id": "SZ-PROD-028",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 87,
+      "triangles": 24798,
+      "camera": [
+        4.027863322395645e-16,
+        1.2500000000000002,
+        -3.289
+      ]
+    },
+    {
+      "id": "SZ-PROD-029",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 73,
+      "triangles": 21238,
+      "camera": [
+        2.478685121474243e-16,
+        1.25,
+        -2.024
+      ]
+    },
+    {
+      "id": "SZ-PROD-030",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 75,
+      "triangles": 22014,
+      "camera": [
+        2.4248006623117594e-16,
+        1.25,
+        -1.9800000000000002
+      ]
+    },
+    {
+      "id": "SZ-PROD-031",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 119,
+      "triangles": 21774,
+      "camera": [
+        5.267205883132766e-16,
+        1.326,
+        -4.301
+      ]
+    },
+    {
+      "id": "SZ-PROD-032",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 101,
+      "triangles": 30390,
+      "camera": [
+        2.478685121474243e-16,
+        1.25,
+        -2.024
+      ]
+    },
+    {
+      "id": "SZ-PROD-033",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 101,
+      "triangles": 30390,
+      "camera": [
+        2.4248006623117594e-16,
+        1.25,
+        -1.9800000000000002
+      ]
+    },
+    {
+      "id": "SZ-PROD-034",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "feeder-storage-slots"
+      ],
+      "calls": 65,
+      "triangles": 15462,
+      "camera": [
+        4.647534602764207e-16,
+        1.2499999999999998,
+        -3.795000000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-035",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "esd-ground-wire"
+      ],
+      "calls": 29,
+      "triangles": 4486,
+      "camera": [
+        4.647534602764207e-16,
+        1.2499999999999998,
+        -3.795000000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-036",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "test-pcb-fixture",
+        "fixture-guide-post",
+        "fixture-clamp",
+        "workstation-pc"
+      ],
+      "calls": 105,
+      "triangles": 14886,
+      "camera": [
+        4.647534602764207e-16,
+        1.2499999999999998,
+        -3.795000000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-037",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "test-pcb-fixture",
+        "fixture-guide-post",
+        "fixture-clamp",
+        "workstation-pc"
+      ],
+      "calls": 105,
+      "triangles": 14886,
+      "camera": [
+        4.647534602764207e-16,
+        1.2499999999999998,
+        -3.795000000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-038",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "conveyor-end-roller",
+        "belt-bearing-block",
+        "conveyor-drive-motor",
+        "rail-width-leadscrew",
+        "rail-adjustment-wheel",
+        "photoelectric-sensor",
+        "sensor-lens",
+        "workbench-esd-surface",
+        "workbench-power-strip",
+        "workbench-sockets"
+      ],
+      "calls": 165,
+      "triangles": 14838,
+      "camera": [
+        5.45580149020146e-16,
+        1.2499999999999998,
+        -4.455000000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-039",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "conveyor-end-roller",
+        "belt-bearing-block",
+        "conveyor-drive-motor",
+        "rail-width-leadscrew",
+        "rail-adjustment-wheel",
+        "photoelectric-sensor",
+        "sensor-lens",
+        "workbench-esd-surface",
+        "workbench-power-strip",
+        "workbench-sockets"
+      ],
+      "calls": 165,
+      "triangles": 14838,
+      "camera": [
+        5.45580149020146e-16,
+        1.2499999999999998,
+        -4.455000000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-040",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "conveyor-end-roller",
+        "belt-bearing-block",
+        "conveyor-drive-motor",
+        "rail-width-leadscrew",
+        "rail-adjustment-wheel",
+        "photoelectric-sensor",
+        "sensor-lens",
+        "workbench-esd-surface",
+        "workbench-power-strip",
+        "workbench-sockets"
+      ],
+      "calls": 165,
+      "triangles": 14838,
+      "camera": [
+        5.45580149020146e-16,
+        1.2499999999999998,
+        -4.455000000000001
+      ]
+    },
+    {
+      "id": "SZ-PROD-041",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 61,
+      "triangles": 12006,
+      "camera": [
+        3.0983564018428034e-16,
+        1.25,
+        -2.53
+      ]
+    },
+    {
+      "id": "SZ-PROD-042",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "strap-guide",
+        "strap-reel",
+        "strap-reel-hub"
+      ],
+      "calls": 109,
+      "triangles": 13398,
+      "camera": [
+        4.647534602764207e-16,
+        1.2499999999999998,
+        -3.795000000000001
+      ]
+    },
+    {
+      "id": "SZ-INSP-043",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 155,
+      "triangles": 37834,
+      "camera": [
+        1.0409497792752501e-16,
+        1.23,
+        -0.85
+      ]
+    },
+    {
+      "id": "SZ-INSP-044",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 139,
+      "triangles": 36298,
+      "camera": [
+        1.0409497792752501e-16,
+        1.23,
+        -0.85
+      ]
+    },
+    {
+      "id": "SZ-INSP-045",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 139,
+      "triangles": 36298,
+      "camera": [
+        1.0409497792752501e-16,
+        1.23,
+        -0.85
+      ]
+    },
+    {
+      "id": "SZ-INSP-046",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 127,
+      "triangles": 35146,
+      "camera": [
+        1.4328367550024035e-16,
+        1.23,
+        -1.1700000000000002
+      ]
+    },
+    {
+      "id": "SZ-INSP-047",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 127,
+      "triangles": 35146,
+      "camera": [
+        1.2736326711132475e-16,
+        1.23,
+        -1.04
+      ]
+    },
+    {
+      "id": "SZ-INSP-048",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 105,
+      "triangles": 24534,
+      "camera": [
+        5.267205883132766e-16,
+        1.326,
+        -4.301
+      ]
+    },
+    {
+      "id": "SZ-INSP-049",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 127,
+      "triangles": 35146,
+      "camera": [
+        1.5920408388915593e-16,
+        1.23,
+        -1.3
+      ]
+    },
+    {
+      "id": "SZ-INSP-050",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 105,
+      "triangles": 24534,
+      "camera": [
+        5.267205883132766e-16,
+        1.326,
+        -4.301
+      ]
+    },
+    {
+      "id": "SZ-INSP-051",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 67,
+      "triangles": 16158,
+      "camera": [
+        3.0983564018428034e-16,
+        1.25,
+        -2.53
+      ]
+    },
+    {
+      "id": "SZ-INSP-052",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 127,
+      "triangles": 35146,
+      "camera": [
+        1.5308084989341916e-16,
+        1.23,
+        -1.25
+      ]
+    },
+    {
+      "id": "SZ-INSP-053",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 143,
+      "triangles": 36682,
+      "camera": [
+        1.1513639346863756e-16,
+        1.23,
+        -0.94016
+      ]
+    },
+    {
+      "id": "SZ-INSP-054",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 159,
+      "triangles": 38218,
+      "camera": [
+        1.2736326711132475e-16,
+        1.23,
+        -1.04
+      ]
+    },
+    {
+      "id": "SZ-INSP-055",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 105,
+      "triangles": 24534,
+      "camera": [
+        5.267205883132766e-16,
+        1.326,
+        -4.301
+      ]
+    },
+    {
+      "id": "SZ-INSP-056",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 105,
+      "triangles": 24534,
+      "camera": [
+        5.267205883132766e-16,
+        1.326,
+        -4.301
+      ]
+    },
+    {
+      "id": "SZ-INSP-057",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 105,
+      "triangles": 24534,
+      "camera": [
+        5.267205883132766e-16,
+        1.326,
+        -4.301
+      ]
+    },
+    {
+      "id": "SZ-INSP-058",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 127,
+      "triangles": 35146,
+      "camera": [
+        1.2736326711132475e-16,
+        1.23,
+        -1.04
+      ]
+    },
+    {
+      "id": "SZ-INSP-059",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 139,
+      "triangles": 36298,
+      "camera": [
+        1.4328367550024035e-16,
+        1.23,
+        -1.1700000000000002
+      ]
+    },
+    {
+      "id": "SZ-INSP-060",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 139,
+      "triangles": 36298,
+      "camera": [
+        1.4328367550024035e-16,
+        1.23,
+        -1.1700000000000002
+      ]
+    },
+    {
+      "id": "SZ-INSP-061",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 267,
+      "triangles": 28062,
+      "camera": [
+        1.206277097160143e-16,
+        1.23,
+        -0.9850000000000001
+      ]
+    },
+    {
+      "id": "SZ-INSP-062",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 127,
+      "triangles": 35146,
+      "camera": [
+        1.0409497792752506e-16,
+        1.23,
+        -0.8500000000000003
+      ]
+    },
+    {
+      "id": "SZ-INSP-063",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 105,
+      "triangles": 24534,
+      "camera": [
+        5.267205883132766e-16,
+        1.326,
+        -4.301
+      ]
+    },
+    {
+      "id": "SZ-INSP-064",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 139,
+      "triangles": 36298,
+      "camera": [
+        1.469576158976824e-16,
+        1.23,
+        -1.2000000000000002
+      ]
+    },
+    {
+      "id": "SZ-INSP-065",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 105,
+      "triangles": 24534,
+      "camera": [
+        4.647534602764207e-16,
+        1.2499999999999998,
+        -3.795000000000001
+      ]
+    },
+    {
+      "id": "SZ-INSP-066",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 171,
+      "triangles": 31806,
+      "camera": [
+        5.267205883132766e-16,
+        1.326,
+        -4.301
+      ]
+    },
+    {
+      "id": "SZ-INSP-067",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 105,
+      "triangles": 24534,
+      "camera": [
+        5.267205883132766e-16,
+        1.326,
+        -4.301
+      ]
+    },
+    {
+      "id": "SZ-INSP-068",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 127,
+      "triangles": 35146,
+      "camera": [
+        1.9104490066698715e-16,
+        1.23,
+        -1.5600000000000003
+      ]
+    },
+    {
+      "id": "SZ-INSP-069",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 127,
+      "triangles": 35146,
+      "camera": [
+        1.0409497792752506e-16,
+        1.23,
+        -0.8500000000000003
+      ]
+    },
+    {
+      "id": "SZ-INSP-070",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess"
+      ],
+      "calls": 79,
+      "triangles": 16042,
+      "camera": [
+        1.0409497792752501e-16,
+        1.23,
+        -0.85
+      ]
+    },
+    {
+      "id": "SZ-INSP-071",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "microscope-focus-knob",
+        "microscope-focus-hub",
+        "microscope-ring-light"
+      ],
+      "calls": 81,
+      "triangles": 16038,
+      "camera": [
+        1.469576158976824e-16,
+        1.23,
+        -1.2000000000000002
+      ]
+    },
+    {
+      "id": "SZ-INSP-072",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "instrument-handle-mount",
+        "instrument-carry-handle",
+        "instrument-power-inlet",
+        "rear-test-terminals"
+      ],
+      "calls": 127,
+      "triangles": 35146,
+      "camera": [
+        1.0409497792752501e-16,
+        1.23,
+        -0.85
+      ]
+    },
+    {
+      "id": "SZ-INSP-073",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "precision-scale-engraving"
+      ],
+      "calls": 101,
+      "triangles": 16470,
+      "camera": [
+        1.04094977927525e-16,
+        1.23,
+        -0.8499999999999999
+      ]
+    },
+    {
+      "id": "SZ-INSP-074",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "precision-scale-engraving"
+      ],
+      "calls": 93,
+      "triangles": 23046,
+      "camera": [
+        1.04094977927525e-16,
+        1.23,
+        -0.8499999999999999
+      ]
+    },
+    {
+      "id": "SZ-INSP-075",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "precision-scale-engraving"
+      ],
+      "calls": 109,
+      "triangles": 15990,
+      "camera": [
+        1.04094977927525e-16,
+        1.23,
+        -0.8499999999999999
+      ]
+    },
+    {
+      "id": "SZ-INSP-076",
+      "environment": true,
+      "finished": 1,
+      "detailGroups": 1,
+      "roles": [
+        "panel-fasteners",
+        "screw-slots",
+        "service-panel-seam",
+        "side-ventilation",
+        "rear-service-recess",
+        "leveling-pad",
+        "leveling-thread",
+        "leveling-locknut"
+      ],
+      "calls": 67,
+      "triangles": 13710,
+      "camera": [
+        5.267205883132766e-16,
+        1.326,
+        -4.301
+      ]
+    }
+  ],
+  "errors": []
+}

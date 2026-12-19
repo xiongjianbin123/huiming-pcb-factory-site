@@ -1,0 +1,36 @@
+{
+  "name": "smart-factory-3d",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "小洲云汇铭智能生产制造基地 · 三维可视化平台",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "test": "node --test tests/*.test.mjs",
+    "preview": "vite preview",
+    "mock-realtime": "node scripts/mock-realtime-server.js",
+    "perf:check": "node scripts/perf-check.js"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.114.0",
+    "@react-three/fiber": "^8.17.10",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.169.0",
+    "three-stdlib": "^2.36.1",
+    "zustand": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.5",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.169.0",
+    "@types/ws": "^8.5.12",
+    "@vitejs/plugin-react": "^4.3.3",
+    "puppeteer-core": "^25.8.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.4.3",
+    "ws": "^8.18.0"
+  }
+}

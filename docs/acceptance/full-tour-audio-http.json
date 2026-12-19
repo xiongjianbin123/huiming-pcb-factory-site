@@ -1,0 +1,173 @@
+{
+  "all_served": true,
+  "clips": [
+    {
+      "id": "TOUR-01",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-02",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-03",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-04",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-05",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-06",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-07",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-08",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-09",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-10",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-11",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-12",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-13",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-14",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-15",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-16",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-17",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-18",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-19",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-20",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-21",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-22",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-23",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-24",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-25",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-26",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-27",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    },
+    {
+      "id": "TOUR-28",
+      "status": 200,
+      "sha_matches": true,
+      "type": "audio/mpeg"
+    }
+  ]
+}

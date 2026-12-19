@@ -1,0 +1,48 @@
+# 离线 3D 重建管线配置
+# 单角度照片 → AI 重建 → 落地归一 → 后处理 → 校验 → 回写 equipment.json
+
+# 当前 backend：triposr（Mac MPS 可跑）
+# 预留：sam3d-mlx（本地 Apple Silicon SAM3D 端口，需 mask）、cloud-sam3d（云上官方）
+backend: triposr
+
+# 推理设备：mps（Apple Silicon）、cuda（Linux+NVIDIA）、cpu（兜底）
+device: mps
+
+# 模型与推理参数
+model:
+  name: stabilityai/TripoSR
+  mc_resolution: 256        # marching cubes 分辨率（256 是 TripoSR 平衡点）
+  cleanup: presentation
+  texture_mode: baked_basecolor
+  texture_resolution: 1024  # 贴图尺寸（2 的幂）
+  texture_completion: mirror_symmetry  # 单角度背面补全策略
+  format: glb
+
+# 三角面预算（按设计文档 §4 / §5）
+triangle_budget:
+  A: 30000
+  B: 8000
+  C: 1500
+
+# 路径（相对路径以 config.yaml 所在目录为基准，即 app/scripts/offline3d/）
+paths:
+  # 公共输出（最终 GLB 落到前端）
+  output_dir: ../../public/models/equipment
+  # 管线中间产物（raw/normalized/final/report）
+  work_dir: ./out
+  # 照片输入
+  inputs_dir: ./inputs
+  # equipment.json 位置
+  equipment_json: ../../public/data/equipment.json
+
+# 运行时
+runtime:
+  timeout_seconds: 600
+  max_retries: 2
+  retry_backoff_seconds: 4
+
+# 校验阈值
+validation:
+  size_tolerance_pct: 5.0   # eq.sizeM 与重建 bounds 偏差容许
+  min_watertight_ratio: 0.85  # 流形闭合比例下限
+  texture_must_be_2n: true   # 贴图尺寸必须是 2 的幂

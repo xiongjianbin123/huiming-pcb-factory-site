@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Editor / OS
+.DS_Store
+.idea
+.vscode
+*.swp
+
+# Build
+dist
+dist-ssr
+*.local
+
+# Deps
+node_modules
+.pnpm-store
+
+# tsc build artifacts
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
+# Local env
+.env.local
+.env.*.local
+
+# Local design-session state (may contain temporary access tokens)
+.superpowers/
+.worktrees/
+
+# Python 离线管线（scripts/offline3d/）
+scripts/offline3d/.venv/
+scripts/offline3d/out/
+scripts/offline3d/inputs/*.jpeg
+scripts/offline3d/inputs/*.png
+scripts/offline3d/weights/
+scripts/offline3d/*.log
+scripts/offline3d/test_pipeline.py
+
+# 生成的 GLB（先不提交，待人工审核）
+public/models/equipment/*.glb

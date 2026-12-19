@@ -1,0 +1,2621 @@
+[
+  {
+    "id": "SZ-PROD-001",
+    "name": "上板机",
+    "brand": "—",
+    "model": "—",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-01",
+    "zoneId": "Z1-LOAD",
+    "level": "B",
+    "category": "production",
+    "position": [
+      39.75,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      1,
+      1.3,
+      0.8
+    ],
+    "rotationY": 180,
+    "description": "上板机",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-002",
+    "name": "全自动锡膏印刷机",
+    "brand": "德森",
+    "model": "Classic1008",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-02",
+    "zoneId": "Z2-PRINT",
+    "level": "B",
+    "category": "production",
+    "position": [
+      38.422,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      1.14,
+      1.505,
+      1.36
+    ],
+    "rotationY": 180,
+    "description": "德森 · Classic1008 · 全自动锡膏印刷机",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-003",
+    "name": "接驳台",
+    "brand": "—",
+    "model": "0.5M",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-02",
+    "zoneId": "Z2-PRINT",
+    "level": "B",
+    "category": "production",
+    "position": [
+      40.7,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      0.5,
+      0.85,
+      0.695
+    ],
+    "rotationY": 180,
+    "description": "0.5M · 接驳台",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-004",
+    "name": "高速贴片机",
+    "brand": "雅马哈",
+    "model": "YS12",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-03",
+    "zoneId": "Z3-PLACE",
+    "level": "A",
+    "category": "production",
+    "position": [
+      35.652,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      1.254,
+      1.445,
+      1.44
+    ],
+    "rotationY": 180,
+    "description": "雅马哈 · YS12 · 高速贴片机",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-005",
+    "name": "泛用贴片机",
+    "brand": "雅马哈",
+    "model": "YS12",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-03",
+    "zoneId": "Z3-PLACE",
+    "level": "A",
+    "category": "production",
+    "position": [
+      34.392,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      1.254,
+      1.445,
+      1.44
+    ],
+    "rotationY": 180,
+    "description": "雅马哈 · YS12 · 泛用贴片机",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-006",
+    "name": "接驳台",
+    "brand": "—",
+    "model": "0.5M",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-02",
+    "zoneId": "Z2-PRINT",
+    "level": "B",
+    "category": "production",
+    "position": [
+      33.515,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      0.5,
+      0.85,
+      0.695
+    ],
+    "rotationY": 180,
+    "description": "0.5M · 接驳台",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-007",
+    "name": "回流焊",
+    "brand": "HELLER",
+    "model": "1809EXL",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-04",
+    "zoneId": "Z4-REFLOW",
+    "level": "A",
+    "category": "production",
+    "position": [
+      30.934,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      4.65,
+      1.6,
+      1.52
+    ],
+    "rotationY": 180,
+    "description": "HELLER · 1809EXL · 回流焊",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-008",
+    "name": "接驳台",
+    "brand": "—",
+    "model": "0.5M",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-02",
+    "zoneId": "Z2-PRINT",
+    "level": "B",
+    "category": "production",
+    "position": [
+      28.3,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      0.5,
+      0.85,
+      0.695
+    ],
+    "rotationY": 180,
+    "description": "0.5M · 接驳台",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-009",
+    "name": "离线2DAOI",
+    "brand": "易科讯",
+    "model": "EKT-VT-680U",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-05",
+    "zoneId": "Z5-AOI",
+    "level": "B",
+    "category": "production",
+    "position": [
+      26.314,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      1.1,
+      1.5,
+      1.3
+    ],
+    "rotationY": 180,
+    "description": "易科讯 · EKT-VT-680U · 离线2DAOI",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-010",
+    "name": "接驳台",
+    "brand": "—",
+    "model": "0.5M",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-02",
+    "zoneId": "Z2-PRINT",
+    "level": "B",
+    "category": "production",
+    "position": [
+      7.1,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      0.5,
+      0.85,
+      0.695
+    ],
+    "rotationY": 180,
+    "description": "0.5M · 接驳台",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-011",
+    "name": "插件线",
+    "brand": "—",
+    "model": "2.4M",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-06",
+    "zoneId": "Z6-DIP",
+    "level": "B",
+    "category": "production",
+    "position": [
+      16.8,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      2.4,
+      0.85,
+      0.64
+    ],
+    "rotationY": 180,
+    "description": "2.4M · 插件线",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-012",
+    "name": "波峰焊",
+    "brand": "—",
+    "model": "—",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-07",
+    "zoneId": "Z7-WAVE",
+    "level": "A",
+    "category": "production",
+    "position": [
+      12.6,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      3.5,
+      1.5,
+      1.2
+    ],
+    "rotationY": 180,
+    "description": "波峰焊",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-013",
+    "name": "下波峰",
+    "brand": "—",
+    "model": "1.2M",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-07",
+    "zoneId": "Z7-WAVE",
+    "level": "C",
+    "category": "production",
+    "position": [
+      9.7,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      1.8,
+      1.5,
+      1.2
+    ],
+    "rotationY": 180,
+    "description": "1.2M · 下波峰",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-014",
+    "name": "下波峰",
+    "brand": "—",
+    "model": "1.8M",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-07",
+    "zoneId": "Z7-WAVE",
+    "level": "B",
+    "category": "production",
+    "position": [
+      19.6,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      1.8,
+      1.5,
+      1.2
+    ],
+    "rotationY": 180,
+    "description": "1.8M · 下波峰",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-015",
+    "name": "DIP 段流水线",
+    "brand": "—",
+    "model": "3M",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-06",
+    "zoneId": "Z6-DIP",
+    "level": "B",
+    "category": "production",
+    "position": [
+      4.2,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      3,
+      0.85,
+      0.7
+    ],
+    "rotationY": 180,
+    "description": "3M · DIP 段流水线",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-016",
+    "name": "装配流水线",
+    "brand": "—",
+    "model": "3m(皮带宽400mm.工作台350mm)",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z8-ASM",
+    "level": "B",
+    "category": "production",
+    "position": [
+      -6.3,
+      0.21,
+      -2
+    ],
+    "sizeM": [
+      3,
+      0.85,
+      0.4
+    ],
+    "rotationY": 90,
+    "description": "3m(皮带宽400mm.工作台350mm) · 装配流水线",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-017",
+    "name": "烧录工位",
+    "brand": "—",
+    "model": "3m",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z8-COAT",
+    "level": "B",
+    "category": "production",
+    "position": [
+      16,
+      0.21,
+      -2.4
+    ],
+    "sizeM": [
+      3,
+      0.85,
+      0.7
+    ],
+    "rotationY": 180,
+    "description": "3m · 烧录工位",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-018",
+    "name": "包装流水线",
+    "brand": "—",
+    "model": "3m(皮带宽400mm.工作台350mm)",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z8-ASM",
+    "level": "B",
+    "category": "production",
+    "position": [
+      -3.6,
+      0.21,
+      -2
+    ],
+    "sizeM": [
+      3,
+      0.85,
+      0.4
+    ],
+    "rotationY": 90,
+    "description": "3m(皮带宽400mm.工作台350mm) · 包装流水线",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-019",
+    "name": "锡膏检测 SPI",
+    "brand": "—",
+    "model": "国产品牌",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-11",
+    "zoneId": "Z2-PRINT",
+    "level": "B",
+    "category": "production",
+    "position": [
+      37.512,
+      0.21,
+      -4.05
+    ],
+    "sizeM": [
+      1.1,
+      1.5,
+      1.4
+    ],
+    "rotationY": 180,
+    "description": "国产品牌 · 锡膏检测 SPI",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸SPI轮廓与台账尺寸不一致，原侧方推定位置占用双线通道。暂停厂内落位；保留台账及单机模型，工位与机型待核实。"
+    },
+    "factoryPlacement": "pending"
+  },
+  {
+    "id": "SZ-PROD-020",
+    "name": "缓存机 筛选机",
+    "brand": "—",
+    "model": "国产品牌",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z8-ASM",
+    "level": "B",
+    "category": "production",
+    "position": [
+      36.84,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      1.1,
+      1.3,
+      1
+    ],
+    "rotationY": 180,
+    "description": "国产品牌 · 缓存机 筛选机",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-021",
+    "name": "收板机",
+    "brand": "—",
+    "model": "国产品牌",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z8-ASM",
+    "level": "B",
+    "category": "production",
+    "position": [
+      27.574,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      0.868,
+      1.3,
+      1.033
+    ],
+    "rotationY": 180,
+    "description": "国产品牌 · 收板机",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-022",
+    "name": "波峰焊后 AOI",
+    "brand": "—",
+    "model": "国产品牌",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-05",
+    "zoneId": "Z7-WAVE",
+    "level": "C",
+    "category": "production",
+    "position": [
+      8.1,
+      0.21,
+      -5.6
+    ],
+    "sizeM": [
+      1.1,
+      1.5,
+      1.3
+    ],
+    "rotationY": 180,
+    "description": "国产品牌 · 波峰焊后 AOI",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-023",
+    "name": "三防涂覆线体",
+    "brand": "—",
+    "model": "含上板机，涂覆机，固化炉，下板机",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z8-COAT",
+    "level": "B",
+    "category": "production",
+    "position": [
+      3.4,
+      0.21,
+      -2.4
+    ],
+    "sizeM": [
+      4.5,
+      1.5,
+      0.8
+    ],
+    "rotationY": 180,
+    "description": "含上板机，涂覆机，固化炉，下板机 · 三防涂覆线体",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-024",
+    "name": "PCBA 清洁机",
+    "brand": "—",
+    "model": "国产品牌",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z8-COAT",
+    "level": "C",
+    "category": "production",
+    "position": [
+      7.0,
+      0.21,
+      -2.4
+    ],
+    "sizeM": [
+      1.1,
+      1.3,
+      0.8
+    ],
+    "rotationY": 180,
+    "description": "国产品牌 · PCBA 清洁机",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-025",
+    "name": "钢网清洗机",
+    "brand": "—",
+    "model": "适用 736*736-370*370mm钢网清洗",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z9-FIX",
+    "level": "C",
+    "category": "production",
+    "position": [
+      37.5,
+      0.21,
+      -10
+    ],
+    "sizeM": [
+      0.9,
+      1.3,
+      0.6
+    ],
+    "rotationY": 180,
+    "description": "适用 736*736-370*370mm钢网清洗 · 钢网清洗机",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-026",
+    "name": "锡膏搅拌机",
+    "brand": "—",
+    "model": "国产品牌",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z9-FIX",
+    "level": "C",
+    "category": "production",
+    "position": [
+      39.0,
+      0.21,
+      -10
+    ],
+    "sizeM": [
+      0.5,
+      0.8,
+      0.5
+    ],
+    "rotationY": 180,
+    "description": "国产品牌 · 锡膏搅拌机",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-027",
+    "name": "炉温测试仪",
+    "brand": "—",
+    "model": "国产品牌",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z9-FIX",
+    "level": "C",
+    "category": "production",
+    "position": [
+      40.5,
+      0.21,
+      -10
+    ],
+    "sizeM": [
+      0.5,
+      0.3,
+      0.4
+    ],
+    "rotationY": 180,
+    "description": "国产品牌 · 炉温测试仪",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-028",
+    "name": "PCB 分板机",
+    "brand": "—",
+    "model": "国产品牌",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z8-COAT",
+    "level": "C",
+    "category": "production",
+    "position": [
+      9.5,
+      0.21,
+      -2.4
+    ],
+    "sizeM": [
+      0.9,
+      1.3,
+      0.7
+    ],
+    "rotationY": 180,
+    "description": "国产品牌 · PCB 分板机",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-029",
+    "name": "锡膏回温机",
+    "brand": "—",
+    "model": "3 瓶锡膏回温",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z9-FIX",
+    "level": "C",
+    "category": "production",
+    "position": [
+      42.0,
+      0.21,
+      -10
+    ],
+    "sizeM": [
+      0.7,
+      0.8,
+      0.5
+    ],
+    "rotationY": 180,
+    "description": "3 瓶锡膏回温 · 锡膏回温机",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-030",
+    "name": "恒温恒湿度干燥柜",
+    "brand": "—",
+    "model": "450*400*776mm 湿度20%-60%RH",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z9-FIX",
+    "level": "C",
+    "category": "production",
+    "position": [
+      37.5,
+      0.21,
+      -12.5
+    ],
+    "sizeM": [
+      0.45,
+      0.776,
+      0.4
+    ],
+    "rotationY": 180,
+    "description": "450*400*776mm 湿度20%-60%RH · 恒温恒湿度干燥柜",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-031",
+    "name": "X-RAY",
+    "brand": "—",
+    "model": "国产离线",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z8-COAT",
+    "level": "B",
+    "category": "production",
+    "position": [
+      12,
+      0.21,
+      -2.4
+    ],
+    "sizeM": [
+      1.5,
+      1.7,
+      1.5
+    ],
+    "rotationY": 180,
+    "description": "国产离线 · X-RAY",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-032",
+    "name": "除湿机",
+    "brand": "—",
+    "model": "国产大功率，工业级",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z9-FIX",
+    "level": "C",
+    "category": "production",
+    "position": [
+      39,
+      0.21,
+      -14
+    ],
+    "sizeM": [
+      0.5,
+      0.8,
+      0.4
+    ],
+    "rotationY": 180,
+    "description": "国产大功率，工业级 · 除湿机",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-033",
+    "name": "空气净化器",
+    "brand": "—",
+    "model": "无尘车间空气净化，杀菌，除醛",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z9-FIX",
+    "level": "C",
+    "category": "production",
+    "position": [
+      40.5,
+      0.21,
+      -14
+    ],
+    "sizeM": [
+      0.4,
+      0.7,
+      0.4
+    ],
+    "rotationY": 180,
+    "description": "无尘车间空气净化，杀菌，除醛 · 空气净化器",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-034",
+    "name": "飞达车",
+    "brand": "—",
+    "model": "雅马哈飞达专用飞达架",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z9-FIX",
+    "level": "B",
+    "category": "production",
+    "position": [
+      42.5,
+      0.21,
+      -12.5
+    ],
+    "sizeM": [
+      1.1,
+      1.5,
+      0.6
+    ],
+    "rotationY": 180,
+    "description": "雅马哈飞达专用飞达架 · 飞达车",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-035",
+    "name": "防静电设备",
+    "brand": "—",
+    "model": "人体静电释放",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z9-CHANGE",
+    "level": "B",
+    "category": "production",
+    "position": [
+      40.8,
+      0.21,
+      5.5
+    ],
+    "sizeM": [
+      0.3,
+      1.5,
+      0.2
+    ],
+    "rotationY": 180,
+    "description": "人体静电释放 · 防静电设备",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-036",
+    "name": "ICT(在线测试仪)",
+    "brand": "—",
+    "model": "国产",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-10",
+    "zoneId": "Z8-COAT",
+    "level": "A",
+    "category": "production",
+    "position": [
+      21.8,
+      0.21,
+      -2.4
+    ],
+    "sizeM": [
+      1.5,
+      1.5,
+      1.2
+    ],
+    "rotationY": 180,
+    "description": "国产 · ICT(在线测试仪)",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-037",
+    "name": "FCT(功能测试)",
+    "brand": "—",
+    "model": "国产",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z8-COAT",
+    "level": "A",
+    "category": "production",
+    "position": [
+      24,
+      0.21,
+      -2.4
+    ],
+    "sizeM": [
+      1.5,
+      1.5,
+      1.2
+    ],
+    "rotationY": 180,
+    "description": "国产 · FCT(功能测试)",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-038",
+    "name": "装配流水线",
+    "brand": "—",
+    "model": "3m*2(皮带宽400mm.工作台350mm.3米1条)",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z8-ASM",
+    "level": "B",
+    "category": "production",
+    "position": [
+      -6.3,
+      0.21,
+      -5.4
+    ],
+    "sizeM": [
+      3,
+      0.85,
+      0.4
+    ],
+    "rotationY": 90,
+    "description": "3m*2(皮带宽400mm.工作台350mm.3米1条) · 装配流水线",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-039",
+    "name": "烧录工位",
+    "brand": "—",
+    "model": "3m+3m 长3米",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z8-COAT",
+    "level": "B",
+    "category": "production",
+    "position": [
+      19.3,
+      0.21,
+      -2.4
+    ],
+    "sizeM": [
+      3,
+      0.85,
+      0.7
+    ],
+    "rotationY": 180,
+    "description": "3m+3m 长3米 · 烧录工位",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-040",
+    "name": "包装流水线",
+    "brand": "—",
+    "model": "3m*2(皮带宽 400mm.工作台 350mm.3米1条)",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z8-ASM",
+    "level": "B",
+    "category": "production",
+    "position": [
+      -3.6,
+      0.21,
+      -5.4
+    ],
+    "sizeM": [
+      3,
+      0.85,
+      0.4
+    ],
+    "rotationY": 90,
+    "description": "3m*2(皮带宽 400mm.工作台 350mm.3米1条) · 包装流水线",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-041",
+    "name": "超声波水清洗设备",
+    "brand": "舒美",
+    "model": "KQ-1000DE",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z8-COAT",
+    "level": "C",
+    "category": "production",
+    "position": [
+      8.3,
+      0.21,
+      -2.4
+    ],
+    "sizeM": [
+      0.8,
+      1,
+      0.6
+    ],
+    "rotationY": 180,
+    "description": "舒美 · KQ-1000DE · 超声波水清洗设备",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "图纸未能逐台定位，放于相关功能区的演示位置，待核实"
+    }
+  },
+  {
+    "id": "SZ-PROD-042",
+    "name": "全自动打包机",
+    "brand": "广东启亚",
+    "model": "SCD-101A",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": "H-SOP-09",
+    "zoneId": "Z8-ASM",
+    "level": "C",
+    "category": "production",
+    "position": [
+      -5,
+      0.21,
+      -0.6
+    ],
+    "sizeM": [
+      1.2,
+      1.5,
+      0.8
+    ],
+    "rotationY": 180,
+    "description": "广东启亚 · SCD-101A · 全自动打包机",
+    "positionEvidence": {
+      "status": "drawing-type-match",
+      "source": "施工图0528 / PL-02 / 第5页",
+      "note": "设备类别对应图示工位；台账资产与现场工位绑定待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-043",
+    "name": "波形发生器",
+    "brand": "优利得",
+    "model": "UTG932E",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "波形发生器",
+    "position": [
+      -6.8,
+      0.21,
+      -36.8
+    ],
+    "sizeM": [
+      0.3,
+      0.15,
+      0.2
+    ],
+    "rotationY": 180,
+    "description": "优利得 · UTG932E · 波形发生器",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-044",
+    "name": "光功率计",
+    "brand": "深圳市开腾通讯有限公司",
+    "model": "Y9-Y0550",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "光功率计",
+    "position": [
+      -6.0,
+      0.21,
+      -36.8
+    ],
+    "sizeM": [
+      0.25,
+      0.08,
+      0.1
+    ],
+    "rotationY": 180,
+    "description": "深圳市开腾通讯有限公司 · Y9-Y0550 · 光功率计",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-045",
+    "name": "光衰减器",
+    "brand": "青岛诺克通信技术有限公",
+    "model": "NK305-6-D",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "光衰减器",
+    "position": [
+      -5.2,
+      0.21,
+      -36.8
+    ],
+    "sizeM": [
+      0.25,
+      0.08,
+      0.1
+    ],
+    "rotationY": 180,
+    "description": "青岛诺克通信技术有限公 · NK305-6-D · 光衰减器",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-046",
+    "name": "耐压测试仪",
+    "brand": "深圳市美瑞克电子科技有限公司",
+    "model": "RK2672AM",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "耐压测试",
+    "position": [
+      -4.4,
+      0.21,
+      -36.8
+    ],
+    "sizeM": [
+      0.45,
+      0.2,
+      0.4
+    ],
+    "rotationY": 180,
+    "description": "深圳市美瑞克电子科技有限公司 · RK2672AM · 耐压测试仪",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-047",
+    "name": "绝缘测试多用仪",
+    "brand": "优利德科技（中国）股份有限公司",
+    "model": "UT5583",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "绝缘电阻",
+    "position": [
+      -3.6,
+      0.21,
+      -36.8
+    ],
+    "sizeM": [
+      0.4,
+      0.2,
+      0.35
+    ],
+    "rotationY": 180,
+    "description": "优利德科技（中国）股份有限公司 · UT5583 · 绝缘测试多用仪",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-048",
+    "name": "雷击浪涌发生器",
+    "brand": "上海索莘 EMCSOSIN",
+    "model": "SUR 700",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-EMC",
+    "level": "A",
+    "category": "inspection",
+    "inspectionType": "EMC 雷击浪涌发生器",
+    "position": [
+      -6.85,
+      0.21,
+      -24.3
+    ],
+    "sizeM": [
+      0.6,
+      1.7,
+      0.8
+    ],
+    "rotationY": 270,
+    "description": "上海索莘 EMCSOSIN · SUR 700 · 雷击浪涌发生器",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-049",
+    "name": "雷击浪涌数据线耦合/去耦网络",
+    "brand": "上海索莘 EMCSOSIN",
+    "model": "CDN I/OE",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-EMC",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "EMC 耦合去耦网络",
+    "position": [
+      -6.85,
+      0.21,
+      -25.45
+    ],
+    "sizeM": [
+      0.5,
+      0.4,
+      0.4
+    ],
+    "rotationY": 270,
+    "description": "上海索莘 EMCSOSIN · CDN I/OE · 雷击浪涌数据线耦合/去耦网络",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-050",
+    "name": "阻尼振荡波发生器（阻尼振荡波抗扰度测试仪、衰减震荡波试验仪）",
+    "brand": "上海索莘 EMCSOSIN",
+    "model": "OWI T3",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-EMC",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "EMC 阻尼振荡波",
+    "position": [
+      -6.85,
+      0.21,
+      -26.6
+    ],
+    "sizeM": [
+      0.6,
+      1.7,
+      0.8
+    ],
+    "rotationY": 270,
+    "description": "上海索莘 EMCSOSIN · OWI T3 · 阻尼振荡波发生器（阻尼振荡波抗扰度测试仪、衰减震荡波试验仪）",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-051",
+    "name": "鼓风干燥箱（高温老化设备）",
+    "brand": "广东启亚",
+    "model": "DHG-9246A",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-AGING",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "高温老化",
+    "position": [
+      -6,
+      0.21,
+      -15.0
+    ],
+    "sizeM": [
+      0.9,
+      1,
+      0.7
+    ],
+    "rotationY": 270,
+    "description": "广东启亚 · DHG-9246A · 鼓风干燥箱（高温老化设备）",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-052",
+    "name": "以太网流量测试仪",
+    "brand": "青岛一卓光电科技有限公司",
+    "model": "T3000A",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-COM",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "以太网流量",
+    "position": [
+      -2.7,
+      0.21,
+      -24.5
+    ],
+    "sizeM": [
+      0.4,
+      0.2,
+      0.5
+    ],
+    "rotationY": 180,
+    "description": "青岛一卓光电科技有限公司 · T3000A · 以太网流量测试仪",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-053",
+    "name": "频谱分析仪",
+    "brand": "普源精电",
+    "model": "DSA875",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-COM",
+    "level": "A",
+    "category": "inspection",
+    "inspectionType": "频谱分析",
+    "position": [
+      -2.7,
+      0.21,
+      -25.75
+    ],
+    "sizeM": [
+      0.3616,
+      0.1788,
+      0.128
+    ],
+    "rotationY": 180,
+    "description": "普源精电 · DSA875 · 频谱分析仪",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-054",
+    "name": "示波器",
+    "brand": "优利德科技（中国）股份有限公司",
+    "model": "UPO1204X",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "示波器",
+    "position": [
+      -2.8,
+      0.21,
+      -36.8
+    ],
+    "sizeM": [
+      0.4,
+      0.2,
+      0.2
+    ],
+    "rotationY": 180,
+    "description": "优利德科技（中国）股份有限公司 · UPO1204X · 示波器",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-055",
+    "name": "冲击电压发生器（冲击试验台）",
+    "brand": "上海索莘 EMCSOSIN",
+    "model": "WVT 255",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-EMC",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "EMC 冲击电压",
+    "position": [
+      -6.85,
+      0.21,
+      -27.75
+    ],
+    "sizeM": [
+      0.8,
+      1.7,
+      0.8
+    ],
+    "rotationY": 270,
+    "description": "上海索莘 EMCSOSIN · WVT 255 · 冲击电压发生器（冲击试验台）",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-056",
+    "name": "射频场感应抗扰度测试系统（射频传导干扰模拟测试仪）",
+    "brand": "上海索莘 EMCSOSIN",
+    "model": "CIT61000-25",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-EMC",
+    "level": "A",
+    "category": "inspection",
+    "inspectionType": "EMC 射频传导抗扰度",
+    "position": [
+      -6.85,
+      0.21,
+      -28.9
+    ],
+    "sizeM": [
+      0.8,
+      1.7,
+      0.8
+    ],
+    "rotationY": 270,
+    "description": "上海索莘 EMCSOSIN · CIT61000-25 · 射频场感应抗扰度测试系统（射频传导干扰模拟测试仪）",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-057",
+    "name": "工频磁场发生器",
+    "brand": "上海索莘 EMCSOSIN",
+    "model": "PFM 1200",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-EMC",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "EMC 工频磁场",
+    "position": [
+      -6.85,
+      0.21,
+      -30.05
+    ],
+    "sizeM": [
+      0.6,
+      1.7,
+      0.6
+    ],
+    "rotationY": 270,
+    "description": "上海索莘 EMCSOSIN · PFM 1200 · 工频磁场发生器",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-058",
+    "name": "功耗测试仪",
+    "brand": "仪迪",
+    "model": "IDI3102R",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "功耗测试",
+    "position": [
+      -2.0,
+      0.21,
+      -36.8
+    ],
+    "sizeM": [
+      0.4,
+      0.15,
+      0.3
+    ],
+    "rotationY": 180,
+    "description": "仪迪 · IDI3102R · 功耗测试仪",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-059",
+    "name": "直流稳压电源",
+    "brand": "艾维泰科",
+    "model": "IV-6003T-3",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "直流稳压电源",
+    "position": [
+      -0.65,
+      0.21,
+      -35.2
+    ],
+    "sizeM": [
+      0.45,
+      0.2,
+      0.35
+    ],
+    "rotationY": 90,
+    "description": "艾维泰科 · IV-6003T-3 · 直流稳压电源",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-060",
+    "name": "交流稳压电源",
+    "brand": "艾维泰科",
+    "model": "APS5002A",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "交流稳压电源",
+    "position": [
+      -0.65,
+      0.21,
+      -34.4
+    ],
+    "sizeM": [
+      0.45,
+      0.2,
+      0.35
+    ],
+    "rotationY": 90,
+    "description": "艾维泰科 · APS5002A · 交流稳压电源",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-061",
+    "name": "通信制造测试装置（公用通信通道（2G/3G/4G）试验装置）",
+    "brand": "R&S",
+    "model": "CMW100",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-COM",
+    "level": "A",
+    "category": "inspection",
+    "inspectionType": "通信制式测试",
+    "position": [
+      -2.7,
+      0.21,
+      -27.0
+    ],
+    "sizeM": [
+      0.354,
+      0.112,
+      0.394
+    ],
+    "rotationY": 180,
+    "description": "R&S · CMW100 · 通信制造测试装置（公用通信通道（2G/3G/4G）试验装置）",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-062",
+    "name": "数据记录仪",
+    "brand": "拓普瑞",
+    "model": "TP1000",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "数据记录",
+    "position": [
+      -0.65,
+      0.21,
+      -33.6
+    ],
+    "sizeM": [
+      0.3,
+      0.1,
+      0.2
+    ],
+    "rotationY": 90,
+    "description": "拓普瑞 · TP1000 · 数据记录仪",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-063",
+    "name": "多功能抗扰度测试仪（浪涌抗扰度试验设备、电快速瞬变脉冲群测试装置）",
+    "brand": "上海索莘 EMCSOSIN",
+    "model": "EMC T02 W",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-EMC",
+    "level": "A",
+    "category": "inspection",
+    "inspectionType": "EMC 电快速瞬变/浪涌抗扰度",
+    "position": [
+      -6.85,
+      0.21,
+      -31.2
+    ],
+    "sizeM": [
+      0.6,
+      1.7,
+      0.8
+    ],
+    "rotationY": 270,
+    "description": "上海索莘 EMCSOSIN · EMC T02 W · 多功能抗扰度测试仪（浪涌抗扰度试验设备、电快速瞬变脉冲群测试装置）",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-064",
+    "name": "静电放电发生器",
+    "brand": "长沙容测电子股份有限公司",
+    "model": "EA-ESD-20",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-EMC",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "EMC 静电放电",
+    "position": [
+      -6.85,
+      0.21,
+      -32.35
+    ],
+    "sizeM": [
+      0.4,
+      0.4,
+      0.4
+    ],
+    "rotationY": 270,
+    "description": "长沙容测电子股份有限公司 · EA-ESD-20 · 静电放电发生器",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-065",
+    "name": "电压跌落发生器",
+    "brand": "上海索莘 EMCSOSIN",
+    "model": "VDT T10",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-EMC",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "EMC 电压跌落",
+    "position": [
+      -6.85,
+      0.21,
+      -33.5
+    ],
+    "sizeM": [
+      0.5,
+      1.5,
+      0.6
+    ],
+    "rotationY": 270,
+    "description": "上海索莘 EMCSOSIN · VDT T10 · 电压跌落发生器",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-066",
+    "name": "恒温恒湿试验箱（高低温交变湿热试验箱）",
+    "brand": "广东启亚",
+    "model": "QY-B-408B",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-AGING",
+    "level": "A",
+    "category": "inspection",
+    "inspectionType": "高低温湿热",
+    "position": [
+      -6,
+      0.21,
+      -17.5
+    ],
+    "sizeM": [
+      1.2,
+      1.7,
+      0.8
+    ],
+    "rotationY": 270,
+    "description": "广东启亚 · QY-B-408B · 恒温恒湿试验箱（高低温交变湿热试验箱）",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-067",
+    "name": "网络功能测试仪",
+    "brand": "北京信而泰科技股份有限公司",
+    "model": "BigTao-220",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-COM",
+    "level": "A",
+    "category": "inspection",
+    "inspectionType": "网络功能测试",
+    "position": [
+      -2.7,
+      0.21,
+      -28.25
+    ],
+    "sizeM": [
+      0.5,
+      1.7,
+      0.6
+    ],
+    "rotationY": 180,
+    "description": "北京信而泰科技股份有限公司 · BigTao-220 · 网络功能测试仪",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-068",
+    "name": "多功能抗扰度测试仪网络",
+    "brand": "上海索莘 EMCSOSIN",
+    "model": "CDN-T02",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-EMC",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "EMC 三相耦合网络",
+    "position": [
+      -6.85,
+      0.21,
+      -34.65
+    ],
+    "sizeM": [
+      0.6,
+      0.4,
+      0.5
+    ],
+    "rotationY": 270,
+    "description": "上海索莘 EMCSOSIN · CDN-T02 · 多功能抗扰度测试仪网络",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-069",
+    "name": "LCR 数字电桥",
+    "brand": "优利德",
+    "model": "UTR2830E",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "LCR 数字电桥",
+    "position": [
+      -0.65,
+      0.21,
+      -32.8
+    ],
+    "sizeM": [
+      0.3,
+      0.1,
+      0.2
+    ],
+    "rotationY": 90,
+    "description": "优利德 · UTR2830E · LCR 数字电桥",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-070",
+    "name": "万用表",
+    "brand": "胜利",
+    "model": "VC890C+MAX",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "万用表",
+    "position": [
+      -0.65,
+      0.21,
+      -32.0
+    ],
+    "sizeM": [
+      0.2,
+      0.05,
+      0.1
+    ],
+    "rotationY": 90,
+    "description": "胜利 · VC890C+MAX · 万用表",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-071",
+    "name": "显微镜",
+    "brand": "广东启亚",
+    "model": "JX-SZM",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "显微镜",
+    "position": [
+      -0.65,
+      0.21,
+      -31.2
+    ],
+    "sizeM": [
+      0.3,
+      0.4,
+      0.25
+    ],
+    "rotationY": 90,
+    "description": "广东启亚 · JX-SZM · 显微镜",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-072",
+    "name": "铜厚测试仪",
+    "brand": "三番",
+    "model": "HC-09C",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "铜厚测试",
+    "position": [
+      -0.65,
+      0.21,
+      -30.4
+    ],
+    "sizeM": [
+      0.25,
+      0.2,
+      0.2
+    ],
+    "rotationY": 90,
+    "description": "三番 · HC-09C · 铜厚测试仪",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-073",
+    "name": "针规",
+    "brand": "广东启亚",
+    "model": "针规 0.6-2.2 间隔 0.01mm",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "量具",
+    "position": [
+      -0.65,
+      0.21,
+      -29.6
+    ],
+    "sizeM": [
+      0.2,
+      0.03,
+      0.1
+    ],
+    "rotationY": 90,
+    "description": "广东启亚 · 针规 0.6-2.2 间隔 0.01mm · 针规",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-074",
+    "name": "塞规",
+    "brand": "广东启亚",
+    "model": "100 长不锈钢塞尺0.05-1.0",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "量具",
+    "position": [
+      -0.65,
+      0.21,
+      -28.8
+    ],
+    "sizeM": [
+      0.2,
+      0.03,
+      0.05
+    ],
+    "rotationY": 90,
+    "description": "广东启亚 · 100 长不锈钢塞尺0.05-1.0 · 塞规",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-075",
+    "name": "游标卡尺",
+    "brand": "广陆数测",
+    "model": "(0~200)mm",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-BENCH",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "量具",
+    "position": [
+      -0.65,
+      0.21,
+      -28.0
+    ],
+    "sizeM": [
+      0.25,
+      0.03,
+      0.05
+    ],
+    "rotationY": 90,
+    "description": "广陆数测 · (0~200)mm · 游标卡尺",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  },
+  {
+    "id": "SZ-INSP-076",
+    "name": "防水试验箱",
+    "brand": "广东启亚",
+    "model": "QY-800IPX1-6",
+    "vendor": "",
+    "purchaseTime": "",
+    "location": "",
+    "ownership": "",
+    "quantity": 1,
+    "batch": "",
+    "note": "",
+    "sopId": null,
+    "zoneId": "LAB-WATER",
+    "level": "B",
+    "category": "inspection",
+    "inspectionType": "防水试验",
+    "position": [
+      -5.9,
+      0.21,
+      -21.8
+    ],
+    "sizeM": [
+      1.5,
+      1.7,
+      1.2
+    ],
+    "rotationY": 270,
+    "description": "广东启亚 · QY-800IPX1-6 · 防水试验箱",
+    "positionEvidence": {
+      "status": "inferred",
+      "source": "实验室526-3 第1页 / 施工图0528 PL-02",
+      "note": "依据功能房间与沿墙台面关系安置；仪器逐台精确位置及现场对应待核实"
+    }
+  }
+]

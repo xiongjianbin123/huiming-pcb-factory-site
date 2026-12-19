@@ -1,0 +1,68 @@
+[
+  {
+    "canvas": true,
+    "stages": 3,
+    "title": "上板机操作",
+    "id": "H-SOP-01"
+  },
+  {
+    "canvas": true,
+    "stages": 3,
+    "title": "印刷机操作",
+    "id": "H-SOP-02"
+  },
+  {
+    "canvas": true,
+    "stages": 3,
+    "title": "SPI 锡膏检测",
+    "id": "H-SOP-11"
+  },
+  {
+    "canvas": true,
+    "stages": 3,
+    "title": "贴片机操作",
+    "id": "H-SOP-03"
+  },
+  {
+    "canvas": true,
+    "stages": 3,
+    "title": "回流焊炉操作",
+    "id": "H-SOP-04"
+  },
+  {
+    "canvas": true,
+    "stages": 3,
+    "title": "AOI 检查仪操作",
+    "id": "H-SOP-05"
+  },
+  {
+    "canvas": true,
+    "stages": 3,
+    "title": "手工插件作业",
+    "id": "H-SOP-06"
+  },
+  {
+    "canvas": true,
+    "stages": 3,
+    "title": "波峰焊操作",
+    "id": "H-SOP-07"
+  },
+  {
+    "canvas": true,
+    "stages": 3,
+    "title": "手工焊接作业",
+    "id": "H-SOP-08"
+  },
+  {
+    "canvas": true,
+    "stages": 3,
+    "title": "FCT 功能测试",
+    "id": "H-SOP-09"
+  },
+  {
+    "canvas": true,
+    "stages": 3,
+    "title": "ICT 在线测试",
+    "id": "H-SOP-10"
+  }
+]
